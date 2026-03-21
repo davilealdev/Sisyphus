@@ -1,1 +1,1 @@
-## Esse é um, aplicativo eficiente de Gerenciamente de rotina e tarefas
+## lugar pra anotar coisa quando for codar
