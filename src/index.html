@@ -1,68 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles/style.css">
-    <title>Sisyphus</title>
-</head>
-<body>
-    
-        <pre id="title">
-    ▄████████  ▄█     ▄████████ ▄██   ▄      ▄███████▄    ▄█    █▄    ███    █▄     ▄████████ 
-  ███    ███ ███    ███    ███ ███   ██▄   ███    ███   ███    ███   ███    ███   ███    ███ 
-  ███    █▀  ███▌   ███    █▀  ███▄▄▄███   ███    ███   ███    ███   ███    ███   ███    █▀  
-  ███        ███▌   ███        ▀▀▀▀▀▀███   ███    ███  ▄███▄▄▄▄███▄▄ ███    ███   ███        
-▀███████████ ███▌ ▀███████████ ▄██   ███ ▀█████████▀  ▀▀███▀▀▀▀███▀  ███    ███ ▀███████████ 
-         ███ ███           ███ ███   ███   ███          ███    ███   ███    ███          ███ 
-   ▄█    ███ ███     ▄█    ███ ███   ███   ███          ███    ███   ███    ███    ▄█    ███ 
- ▄████████▀  █▀    ▄████████▀   ▀█████▀   ▄████▀        ███    █▀    ████████▀   ▄████████▀  
-                                                                                                                                                                                                                                     
-</pre>
-<main>
-    
-    <div id="habitsManage">
-        <h3 style="text-align: center;">Tarefas Obrigatórias</h3>
-        <label><input placeholder="|>" id="addHabitInput" type="text" > <button id="addHabitBtn">Add ++</button></label>
-          <br>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <title>Snake!</title>
+  </head>
+  <body>
+    <pre id="title">
+                               ▄                ▄       
+               ▀▄     █ █       █▄▄ █ █         █       
+   ▄▀▄          █   ▄▄▄      ▀▀█  ▄▄▄           █       
+▄▄▀   ▀▄        █▀▀▀          ▄▀   ▄▀▀          █       
+        ▀▄▄     █             █  ▄              ▀       
+                 ▀▀▀▀▀▀▀     █   ▀▄▄▄▄          █       
+                                                              
+</pre
+    >
 
-          
-        <div id="habit"><input type="checkbox" name="Estudar" id="study"> Estudar</div>
-        <div id="habit"><input type="checkbox" name="Estudar" id="study"> Estudar</div>
-        <div id="habit"><input type="checkbox" name="Estudar" id="study"> Estudar</div>
+    <main>
+      <div id="habitsManage">
+        <h3 style="text-align: center">Obrigações Diárias</h3>
+        <label
+          ><input placeholder="|>" id="addHabitInput" type="text" />
+          <button id="addHabitBtn">Add ++</button></label
+        >
+        <br />
 
-        <hr>
-        <p>Tarefas Concluidas : <span id="completeTask">84%</span></p>
-        <p>Dia : <span id="dayMood">Bom</span></p>
-        <p></p>
-    
-    </div>
-    
-        <div id="list-div">
-            <h3>Lista de Tarefas</h3>
-            <label><input placeholder="|>" id="addItemInput" type="text" > <button id="addItemBtn">Add ++</button></label>
-            <br>
-            <ul id="lista">
-                <li>Lavar Roupas</li>
-                <li>Ir Pra Academia</li>
-                <li>Everybody love Sunshine</li>
-                <li>Lavar Roupas</li>
-                <li>Ir Pra Academia</li>
-                <li>Everybody love Sunshine</li>
-                <li>Lavar Roupas</li>
-                <li>Ir Pra Academia</li>
-                <li>Everybody love Sunshine</li>
-                <li>Lavar Roupas</li>
-                <li>Ir Pra Academia</li>
-                <li>Everybody love Sunshine</li>
-            </ul>
-    
-        </div>
-</main>
-    
+        <ul id="habitsList">
+          <!-- <li id="habitsItem">
+            <input type="checkbox" name="habitsCheckbox" id="habitsCheckbox"/>
+            Estudar 
+            <button id="deleteHabit">X</button>
+          </li>           -->
+        </ul> 
+      </div>
 
+      <div id="list-div">
+        <h3>Lista de Tarefas</h3>
+        <label
+          ><input placeholder="|>" id="addItemInput" type="text" />
+          <button id="addItemBtn">Add ++</button></label
+        > 
     
+        <ul id="todoList">
+        </ul>
+        <p>Tarefas Concluidas: <span id="completeTask">0%</span></p>
+      </div>
+    </main>
 
     <script src="scripts/index.js"></script>
-</body>
-</html> 
+  </body>
+</html>

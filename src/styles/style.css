@@ -9,54 +9,28 @@ body{
     font-weight: 600;
     font-style: normal;
     overflow: hidden;
-  
-  align-items: center;
+    align-items: center;
 }
 
 *{
     font-family: "JetBrains Mono", monospace;
 }
 
-main{
+pre#title{
+    padding: 10px;
+    color: rgb(255, 238, 3);
+    font-size: 8px;
+    border:double 6px yellow;
+    text-align: center;
+}
 
+main{
     display: flex;
-   
     justify-content: space-around;
 }
 
 
-
-#list-div{
-    display: flex;
-    flex-direction: column;
-    float: right;
-}
-
-pre{
-    padding: 10px;
-    color: rgb(255, 238, 3);
-    font-size: 10px;
-    border:double 6px yellow;
-    text-align: center;
-   
-}
-
-
-input#addItemInput{
-    background-color: rgba(0, 0, 0, 0);
-    width: 230px;
-    height: 50px;
-    border:double 6px yellow;
-    color: yellow;
-    margin-top: 10px;
-   
-}
-
-input#addItemInput::placeholder{
-    color: yellow;
-    animation: piscar 1s infinite;
-}
-
+/* Estilização da Seção De Hábitos Obrigatórios */
 input#addHabitInput{
     background-color: rgba(0, 0, 0, 0);
     width: 230px;
@@ -65,19 +39,10 @@ input#addHabitInput{
     color: yellow;
     margin-top: 10px;
 }
+
 input#addHabitInput::placeholder{
     color: yellow;
     animation: piscar 1s infinite;
-}
-
-
-#addItemBtn{
-    background-color: rgba(0, 0, 0, 0);
-    color: yellow;
-    width: 100px;
-    height: 65px;
-    border:double 6px yellow;
-    margin-top: 10px;
 }
 
 #addHabitBtn{
@@ -89,17 +54,129 @@ input#addHabitInput::placeholder{
     margin-top: 10px;
 }
 
-#lista{
-    color: yellow;
+#habitsList{
+    padding: 20px;
+    list-style-type: none;
     border:double 6px yellow;
-    width: 300px;
-    height: 200px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    overflow: hidden;
+    height: 150px;
     overflow-y: scroll;
+    overflow-x: hidden;
 }
 
-#lista::-webkit-scrollbar{
+#habitsList::-webkit-scrollbar{
     background-color: rgba(255, 255, 0, 0);
 }
+.habitsItem{
+    background-color: rgb(41, 30, 30);
+    width: 270px;
+    height: 22px;
+    padding: 7px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    border: double 2px yellow;
+    display: flex;
+    overflow: hidden;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.habitsCheckbox{
+    background-color: black;
+}
+
+.deleteHabit{
+    background-color: rgb(22, 17, 17);
+    color: yellow;
+    border: solid 2px;
+    border-radius: 5px;
+}
+
+.moodBtn{
+    background-color: rgba(0, 0, 0, 0);
+    color: yellow;
+    border:double 6px yellow;
+    padding: 5px;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+.moodBtn:hover{
+    background-color: black ;
+    transition: 1s;
+}
+
+/* ESTILIZAÇÃO DA LISTA DE TAREFAS: */
+
+#list-div{
+    display: flex;
+    flex-direction: column;
+    float: right;
+    align-items: center;
+    padding: 0;
+}
+
+input#addItemInput{
+    background-color: rgba(0, 0, 0, 0);
+    width: 230px;
+    height: 30px;
+    border:double 6px yellow;
+    color: yellow;
+    margin-top: 10px;
+}
+
+input#addItemInput::placeholder{
+    color: yellow;
+    animation: piscar 1s infinite;
+}
+
+
+#addItemBtn{
+    background-color: rgba(0, 0, 0, 0);
+    color: yellow;
+    width: 100px;
+    height: 45px;
+    border:double 6px yellow;
+    margin-top: 10px;
+}
+
+#todoList{
+    width: 300px;
+    padding: 20px;
+    list-style-type: none;
+    border:double 6px yellow;
+    height: 150px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+#todoList::-webkit-scrollbar{
+    background-color: rgba(255, 255, 0, 0);
+}
+
+.todoItem{
+    background-color: rgb(41, 30, 30);
+    width: 290px;
+   
+    padding: 5px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    border: double 2px yellow;
+    display: flex;
+    overflow: hidden;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.deleteTodoItem{
+    background-color: rgb(22, 17, 17);
+    color: yellow;
+    border: solid 2px;
+    border-radius: 5px;
+}
+
+.completed{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+
